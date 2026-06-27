@@ -1,0 +1,22 @@
+# Build output
+target/
+
+# Test output (reports, CSVs, logs generated at runtime)
+test-output/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.eclipse
+
+# macOS
+.DS_Store
+
+# Maven wrapper (if not used)
+.mvn/
+
+# Log files
+*.log

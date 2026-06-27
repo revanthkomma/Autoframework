@@ -1,0 +1,32 @@
+{
+  "tc3": {
+    "expectedSlidesCount": 5,
+    "slides": [
+      {
+        "index": 0,
+        "title": "Philon Jr. Brings His Competitive Edge to Philly",
+        "expectedDurationSeconds": 5
+      },
+      {
+        "index": 1,
+        "title": "Watch Recap: Labaron Philon Jr. Introductory Press Conference",
+        "expectedDurationSeconds": 5
+      },
+      {
+        "index": 2,
+        "title": "Meet the No. 22 Pick in the 2026 NBA Draft, Labaron Philon Jr.",
+        "expectedDurationSeconds": 5
+      },
+      {
+        "index": 3,
+        "title": "Watch Recap: Gansey Spoke to Media About 2026 NBA Draft",
+        "expectedDurationSeconds": 5
+      },
+      {
+        "index": 4,
+        "title": "76ers Employees Volunteer at Camden Community Clean-Up",
+        "expectedDurationSeconds": 5
+      }
+    ]
+  }
+}

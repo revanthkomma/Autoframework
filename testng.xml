@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NBA Automation Suite" parallel="tests" thread-count="4">
+
+    <test name="TC1 - Warriors Jackets">
+        <parameter name="cucumber.filter.tags" value="@TC1"/>
+        <classes>
+            <class name="com.revanth.veeva.runners.TestRunner"/>
+        </classes>
+    </test>
+
+    <test name="TC2 - Warriors News Videos">
+        <parameter name="cucumber.filter.tags" value="@TC2"/>
+        <classes>
+            <class name="com.revanth.veeva.runners.TestRunner"/>
+        </classes>
+    </test>
+
+    <test name="TC3 - Sixers Tickets Slides">
+        <parameter name="cucumber.filter.tags" value="@TC3"/>
+        <classes>
+            <class name="com.revanth.veeva.runners.TestRunner"/>
+        </classes>
+    </test>
+
+    <test name="TC4 - Bulls Footer Links">
+        <parameter name="cucumber.filter.tags" value="@TC4"/>
+        <classes>
+            <class name="com.revanth.veeva.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
